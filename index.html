@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priya ❤️ Darshil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="bg"></canvas>
+
+      <div class="overlay">
+        <header>
+          <div class="top-controls">
+            <button id="music-toggle" class="icon-btn">🎵</button>
+          </div>
+          <h1 class="glow-text">Priya ❤️ Darshil</h1>
+          <p class="subtitle">A digital space for their love</p>
+        </header>
+
+        <main>
+          <div class="message-container">
+            <h2 id="dynamic-message">Priya needs Darshil...</h2>
+          </div>
+          
+          <div id="love-letter-section" class="glass-section hidden">
+            <div class="letter-content">
+              <p id="typewriter-text"></p>
+            </div>
+            <button id="close-letter-btn" class="close-btn">✖</button>
+          </div>
+        </main>
+
+        <footer>
+          <div class="footer-actions">
+            <button id="love-letter-btn" class="glass-btn secondary">
+              <span class="icon">💌</span>
+              <span>Our Letters</span>
+            </button>
+            <button id="call-btn" class="glass-btn">
+              <span class="icon">📞</span>
+              <span>Call Darshil</span>
+            </button>
+          </div>
+        </footer>
+      </div>
+
+      <div id="call-overlay" class="hidden">
+        <div class="calling-screen glass">
+          <div class="avatar-ring">
+            <div class="avatar">D</div>
+          </div>
+          <h3>Darshil</h3>
+          <p class="phone-number">+91 8128202663</p>
+          <div class="call-status">ringing...</div>
+          
+          <div class="ring-animation">
+            <div class="ring"></div>
+            <div class="ring"></div>
+            <div class="ring"></div>
+          </div>
+
+          <div class="call-actions">
+            <button id="end-call-btn" class="end-call-btn">
+              <span class="btn-icon">✖</span>
+              <span>End</span>
+            </button>
+          </div>
+          
+          <div class="darshil-phone-status">
+            <p>Waiting for Darshil to answer... 💓</p>
+          </div>
+        </div>
+      </div>
+      
+      <audio id="bg-music" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
